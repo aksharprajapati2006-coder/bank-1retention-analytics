@@ -23,7 +23,7 @@ venv\Scripts\activate          # Windows   (Mac/Linux: source venv/bin/activate)
 pip install -r requirements.txt
 streamlit run app.py
 ```
-Open http://localhost:8501.
+Open https://g4zqgmpg6awjso8s7fp8q7.streamlit.app/.
 
 ## Push to GitHub
 1. Create an empty repo on github.com (e.g. `bank-retention-analytics`), no README.
